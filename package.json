@@ -12,8 +12,8 @@
     "dist"
   ],
   "scripts": {
-    "dev": "node init && vite --port 3000 --open /playground/",
-    "build": "node init && tsc && vite build",
+    "dev": "vite --port 3000 --open /playground/",
+    "build": "tsc && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
