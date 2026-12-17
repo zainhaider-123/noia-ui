@@ -17,8 +17,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && node scripts/build.js",
-    "dev": "node init && node scripts/build.js --watch"
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js --watch"
   },
   "devDependencies": {
     "dotenv": "^8.2.0",
